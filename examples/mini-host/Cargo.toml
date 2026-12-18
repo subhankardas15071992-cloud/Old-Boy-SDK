@@ -1,0 +1,13 @@
+[package]
+name = "mini-host"
+version = "1.0.0"
+edition = "2021"
+description = "Mini Host Example for Old Boy SDK"
+
+[[bin]]
+name = "mini-host"
+path = "src/main.rs"
+
+[dependencies]
+old-boy-sdk = { path = "../../../old-boy-sdk", features = ["vst2_4", "host"] }
+anyhow = "1.0"

@@ -1,0 +1,13 @@
+[package]
+name = "gain-example"
+version = "1.0.0"
+edition = "2021"
+description = "Simple Gain Plugin Example for Old Boy SDK"
+
+[lib]
+name = "gain_example"
+crate-type = ["cdylib"]
+
+[dependencies]
+old-boy-sdk = { path = "../../../old-boy-sdk", features = ["vst2_4", "plugin"] }
+libm = "0.2"
