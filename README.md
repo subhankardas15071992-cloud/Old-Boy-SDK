@@ -2,6 +2,12 @@
 
 A cleanroom, open-source Rust implementation of the VST 2.4 SDK, supporting both 32-bit and 64-bit VST plugins. Licensed under MIT.
 
+## Nebula Re-Animator Project
+
+Old Boy SDK is a part of the Nebula Re-Animator Project, if you want to donate to the project please use the Gumroad link:
+
+**https://subhankar42.gumroad.com/l/xdmspy**
+
 ## Features
 
 - **Complete VST 2.4 Implementation**: All opcodes, structures, and callbacks from the original Steinberg VST 2.4 SDK
